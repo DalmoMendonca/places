@@ -1,0 +1,7 @@
+# Oh, the Places You Went! — Google Location History Visualizer
+
+Visualize Google Maps location history as an animated journey.
+
+- [Application](https://places.dalmo.ai/)
+- [Visualize Google Maps location history as an animated journey](https://places.dalmo.ai/guide/): Turn a compatible location history export into a map-based visual record of where you have traveled.
+- [Project collection](https://dalmo.ai/projects/)
